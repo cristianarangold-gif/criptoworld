@@ -1,6 +1,6 @@
 ---
 titulo: "Binance moverá sus cold wallets a direcciones nuevas y creará un fondo de 10 millones para seguridad poscuántica"
-descripcion: "Binance migrará fondos de sus cold wallets por precaución y destinará al menos 10 millones de dólares a seguridad poscuántica. Los usuarios no tienen que hacer nada."
+descripcion: "Binance moverá fondos de sus cold wallets a direcciones nuevas y dotará con 10 millones un programa poscuántico. Los clientes no deben hacer nada."
 fecha: 2026-12-06
 fuentes:
   - title: "Binance: anuncio oficial sobre ajustes preventivos de cold wallets y el Post-Quantum Support Program (5 de diciembre de 2026)"
